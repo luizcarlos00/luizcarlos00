@@ -1,33 +1,40 @@
-# Hi there, I'm Luiz Carlos 👋
+<div align="center">
 
-I'm a passionate developer and data enthusiast, always eager to learn and build new things.
+  <!-- Banner Animado de Digitação -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Ol%C3%A1%2C+eu+sou+Luiz+Carlos!+%F0%9F%91%8B;AI+Engineer+%26+Data+Scientist+%F0%9F%A4%96;Full+Stack+Developer+(Next.js+%7C+NestJS+%7C+FastAPI);Computer+Vision+%26+RAG+Enthusiast+%F0%9F%91%81%EF%B8%8F" alt="Typing SVG" />
+  </a>
 
-- 🎓 I'm currently pursuing a bachelor's degree in **Data Science and Artificial Intelligence** at the **Federal University of Paraíba (UFPB)**.
-- 💻 I'm working with **Web Development**, focusing on creating modern and responsive applications.
-- 🌱 I’m currently learning **TypeScript** to enhance my frontend skills and diving deep into **Machine Learning**.
-- 🔬 My main area of interest is **Computer Vision applied to Healthcare**, looking for ways to use technology to improve people's lives.
+  <p align="center">
+    Graduando em <b>Ciência de Dados e Inteligência Artificial</b> na <b>UFPB</b> | Líder de Visão Computacional na <b>CortechX</b> | Membro da <b>TAIL</b>
+  </p>
+
+  <!-- Badges de Contato e Redes -->
+  <p align="center">
+    <a href="https://www.linkedin.com/in/Luiz%20Carlos" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    </a>
+    <a href="mailto:luizcarlosveloso174@gmail.com">
+      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    </a>
+    <a href="https://github.com/luizcarlos00">
+      <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    </a>
+    <img src="https://komarev.com/ghpvc/?username=luizcarlos00&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  </p>
+
+</div>
 
 ---
 
-<div align="left">
-   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-</div>
+### 👨‍💻 Sobre Mim & Interesses
 
-###
-
-<img align="right" height="0" src=""  />
-
-###
-
-<div align="left">
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-</div>
-
-###
+```yaml
+nome: "Luiz Carlos Veloso de A. L. Neto"
+localizacao: "João Pessoa, PB - Brasil"
+formacao: "Bacharelado em Ciência de Dados e IA @ UFPB (2028.2)"
+interesses:
+  - "Ciência de Dados"
+  - "Inteligência Artificial (Agentes Autônomos & RAG)"
+  - "Engenharia de Dados"
+  - "Visão Computacional (IHC)"
